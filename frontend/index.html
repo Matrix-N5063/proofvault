@@ -3,50 +3,81 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ProofVault</title>
+  <title>ProofVault: Never pay for a repair that should be free</title>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="landing.css">
+  <link rel="stylesheet" href="theme.css">
 </head>
 <body>
-  <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+  <div class="blob b1"></div><div class="blob b2"></div>
 
-  <main>
-    <header class="brand">
-      <svg class="logo" viewBox="0 0 64 64">
+  <nav class="glass nav">
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 64 64" width="34">
         <defs>
           <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#8b5cf6"/>
+            <stop offset="0" stop-color="#22d3ee"/>
+            <stop offset="1" stop-color="#8b5cf6"/>
           </linearGradient>
         </defs>
         <path d="M32 4C32 4 8 16 8 34c0 14 11 26 24 26s24-12 24-26C56 16 32 4 32 4z" fill="url(#lg)"/>
         <path d="M21 33l8 8 14-16" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
       </svg>
-      <div>
-        <h1>Proof<span>Vault</span></h1>
-        <small>Never lose a warranty again</small>
+      <span>Proof<b>Vault</b></span>
+    </a>
+    <div class="links">
+      <a href="index.html">Home</a>
+      <a href="#help">How it helps</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <a class="btn small" href="app.html">Open My Locker</a>
+  </nav>
+
+  <header class="hero">
+    <div class="copy">
+      <h1>Never pay for a repair that <span>should be free.</span></h1>
+      <p>ProofVault locks away your purchases and counts down every warranty, so a lost paper bill never costs you money.</p>
+      <a class="btn" href="app.html">Start Free Locker</a>
+      <div class="chips">
+        <span class="glass">Free to use</span>
+        <span class="glass">No signup needed</span>
+        <span class="glass">Works on phone</span>
       </div>
-    </header>
+    </div>
 
-    <section class="stats">
-      <div class="glass stat"><b id="s-total">0</b><span>Items</span></div>
-      <div class="glass stat"><b id="s-soon">0</b><span>Ending soon</span></div>
-      <div class="glass stat"><b id="s-exp">0</b><span>Expired</span></div>
-    </section>
-
-    <form id="addForm" class="glass">
-      <input id="name" placeholder="Product name" required>
-      <div class="row">
-        <input id="date" type="date" required>
-        <input id="months" type="number" placeholder="Warranty (months)" min="1" required>
+    <div class="glass preview">
+      <h4>Warranty Summary</h4>
+      <div class="mini-stats">
+        <div class="glass"><b class="a">14</b><span>Protected</span></div>
+        <div class="glass"><b class="b">1</b><span>Ending soon</span></div>
+        <div class="glass"><b class="c">2</b><span>Expired</span></div>
       </div>
-      <button type="submit">Secure it</button>
-    </form>
+      <div class="mini-cards">
+        <div class="glass item green"><i>💻</i><strong>Laptop</strong><small>290 days left</small></div>
+        <div class="glass item amber"><i>🍳</i><strong>Kitchen Mixer</strong><small>15 days left</small></div>
+        <div class="glass item coral"><i>📺</i><strong>Smart TV</strong><small>Expired</small></div>
+      </div>
+    </div>
+  </header>
 
-    <div id="list"></div>
-  </main>
+  <section id="help" class="help">
+    <h2>How it helps</h2>
+    <div class="grid">
+      <div class="glass card"><h3>📥 Save purchases</h3><p>Keep every product, date and warranty in one private place.</p></div>
+      <div class="glass card"><h3>🧮 Zero date math</h3><p>Days left are counted for you, automatically.</p></div>
+      <div class="glass card"><h3>🚦 Color alerts</h3><p>Green is safe, amber is ending soon, red is expired.</p></div>
+      <div class="glass card story"><h3>Example story</h3><p>Riya saw her mixer turn amber with 15 days left. She found a fault and got it repaired free, saving about ₹4,500.</p></div>
+    </div>
+  </section>
 
-  <script src="app.js"></script>
+  <footer id="contact" class="glass foot">
+    <div><b>ProofVault</b><p>Remember warranties. Keep your money.</p></div>
+    <div class="fl">
+      <a href="index.html">About</a>
+      <a href="#contact">Contact</a>
+      <a href="index.html">Privacy</a>
+      <a href="index.html">Terms</a>
+    </div>
+  </footer>
 </body>
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="theme.css">
-</head>
+</html>
