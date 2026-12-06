@@ -16,6 +16,7 @@ db.exec(`
 const app = express();
 app.use(cors());
 app.use(express.json());
+app.use(express.static(path.join(__dirname, "../frontend")));
 
 app.get("/api/items", (req, res) => {
   res.json(db.prepare("SELECT * FROM items").all());
@@ -34,4 +35,5 @@ app.delete("/api/items/:id", (req, res) => {
   res.json({ ok: true });
 });
 
-app.listen(3000, () => console.log("Server running on http://localhost:3000"));
+const PORT = process.env.PORT || 3000;
+app.listen(PORT, () => console.log("Server running on port " + PORT));
