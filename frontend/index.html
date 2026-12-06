@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ProofVault</title>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+
+  <main>
+    <header class="brand">
+      <svg class="logo" viewBox="0 0 64 64">
+        <defs>
+          <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#8b5cf6"/>
+          </linearGradient>
+        </defs>
+        <path d="M32 4C32 4 8 16 8 34c0 14 11 26 24 26s24-12 24-26C56 16 32 4 32 4z" fill="url(#lg)"/>
+        <path d="M21 33l8 8 14-16" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <div>
+        <h1>Proof<span>Vault</span></h1>
+        <small>Never lose a warranty again</small>
+      </div>
+    </header>
+
+    <section class="stats">
+      <div class="glass stat"><b id="s-total">0</b><span>Items</span></div>
+      <div class="glass stat"><b id="s-soon">0</b><span>Ending soon</span></div>
+      <div class="glass stat"><b id="s-exp">0</b><span>Expired</span></div>
+    </section>
+
+    <form id="addForm" class="glass">
+      <input id="name" placeholder="Product name" required>
+      <div class="row">
+        <input id="date" type="date" required>
+        <input id="months" type="number" placeholder="Warranty (months)" min="1" required>
+      </div>
+      <button type="submit">Secure it</button>
+    </form>
+
+    <div id="list"></div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+<link rel="stylesheet" href="theme.css">
+</html>
